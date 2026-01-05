@@ -18,11 +18,11 @@ def remove_task(index: int) -> None:
 def complete_task(index : int) -> None:
     todo_list[complete_task_index - 1][1] = COMPLETE
 
-def sort_todo_list():
+def sort_todo_list() -> None:
     todo_list.sort()
     print("Список отсортирован")
 
-def print_todo_list():
+def print_todo_list() -> None:
     print("Список задач:")
 
     for i in range(len(todo_list)):
