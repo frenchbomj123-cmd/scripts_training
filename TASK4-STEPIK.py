@@ -13,12 +13,9 @@ In addition to his plays, Shakespeare wrote many short poems and a few longer po
 Like his plays, these poems are still famous today."""
 
 count = 0
+articles = ("a","an","the")
 for word in string.split():
-    if "a" == word:
-        count+=1
-    if "an"== word:
-        count+=1
-    if "the" == word:
+    if word in articles:
         count+=1
 
 print(f"Общее количество артиклей: {count}")
